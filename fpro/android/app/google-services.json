@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "299169022625",
+    "firebase_url": "https://fpro-7fba3-default-rtdb.firebaseio.com",
+    "project_id": "fpro-7fba3",
+    "storage_bucket": "fpro-7fba3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:299169022625:android:3b3c7008281b1d9205a6e0",
+        "android_client_info": {
+          "package_name": "com.example.fpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8H-PU5jy7KErfxLoT_kQh_Kju8GYDMc8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

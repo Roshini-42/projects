@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "424317027911",
+    "project_id": "authen2-edadf",
+    "storage_bucket": "authen2-edadf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424317027911:android:c64d84dea11f6c266c5362",
+        "android_client_info": {
+          "package_name": "com.example.auth4"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "424317027911-86mc04h49ehols8jbnip3df0qnc7fv85.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.auth4",
+            "certificate_hash": "9b2f389999ff89745bde7cfcf140096d901a6a7f"
+          }
+        },
+        {
+          "client_id": "424317027911-5gip2s0q5iaaiuic8josl8tf74r9hrvk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdBW2GF1MiB7MHs0Y2s3vnA4JiNRCPjAM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "424317027911-5gip2s0q5iaaiuic8josl8tf74r9hrvk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "424317027911-6ftgkn1o3r0er7v1dhh0f35pnchstsui.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.auth4"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
